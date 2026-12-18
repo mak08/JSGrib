@@ -410,6 +410,122 @@ const GRIB2_SECTIONS = [
 },
 {
 "section": "3",
+"template": "30",
+"fields": [
+{
+"name": "shapeOfTheEarth",
+"octets": "15",
+"type": "codetable"
+},
+{
+"name": "scaleFactorOfRadiusOfSphericalEarth",
+"octets": "16",
+"type": "unsigned"
+},
+{
+"name": "scaledValueOfRadiusOfSphericalEarth",
+"octets": "17-20",
+"type": "unsigned"
+},
+{
+"name": "scaleFactorOfMajorAxisOfOblateSpheroidEarth",
+"octets": "21",
+"type": "unsigned"
+},
+{
+"name": "scaledValueOfMajorAxisOfOblateSpheroidEarth",
+"octets": "22-25",
+"type": "unsigned"
+},
+{
+"name": "scaleFactorOfMinorAxisOfOblateSpheroidEarth",
+"octets": "26",
+"type": "unsigned"
+},
+{
+"name": "scaledValueOfMinorAxisOfOblateSpheroidEarth",
+"octets": "27-30",
+"type": "unsigned"
+},
+{
+"name": "Nx",
+"octets": "31-34",
+"type": "unsigned"
+},
+{
+"name": "Ny",
+"octets": "35-38",
+"type": "unsigned"
+},
+{
+"name": "latitudeOfFirstGridPoint",
+"octets": "39-42",
+"type": "signed"
+},
+{
+"name": "longitudeOfFirstGridPoint",
+"octets": "43-46",
+"type": "unsigned"
+},
+{
+"name": "resolutionAndComponentFlags",
+"octets": "47",
+"type": "codeflag"
+},
+{
+"name": "LaD",
+"octets": "48-51",
+"type": "signed"
+},
+{
+"name": "LoV",
+"octets": "52-55",
+"type": "unsigned"
+},
+{
+"name": "Dx",
+"octets": "56-59",
+"type": "unsigned"
+},
+{
+"name": "Dy",
+"octets": "60-63",
+"type": "unsigned"
+},
+{
+"name": "projectionCentreFlag",
+"octets": "64",
+"type": "codeflag"
+},
+{
+"name": "scanningMode",
+"octets": "65",
+"type": "codeflag"
+},
+{
+"name": "Latin1",
+"octets": "66-69",
+"type": "signed"
+},
+{
+"name": "Latin2",
+"octets": "70-73",
+"type": "signed"
+},
+{
+"name": "latitudeOfSouthernPole",
+"octets": "74-77",
+"type": "signed"
+},
+{
+"name": "longitudeOfSouthernPole",
+"octets": "78-81",
+"type": "unsigned"
+}
+]
+},
+{
+"section": "3",
 "template": "2",
 "fields": [
 {
